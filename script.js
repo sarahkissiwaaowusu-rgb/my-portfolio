@@ -9,7 +9,7 @@ if (themeToggle) {
     }
 });
 }
-const contactForm = document.getElementById("contactForm");
+const contactForm = document.getElementById("contact-form");
 const formMessage = document.getElementById("form-message");
 if(contactForm){
     contactForm.addEventListener("submit", function (event){
